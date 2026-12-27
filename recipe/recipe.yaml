@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: leocad
-  version: "26.09"
+  version: "26.12"
 
 package:
   name: ${{ name }}
@@ -10,13 +10,13 @@ package:
 
 source:
   url: https://github.com/leozide/leocad/archive/v${{ version }}.tar.gz
-  sha256: 01c78e274cb2e3d496d6e904333f1cff88afb94929b5c9c7eb42bc018f3a530b
+  sha256: 2ff28daccfebb21c565dff43e9f5258edfc0f616bcd437d474cc492c86f10593
   patches:
     - ldraw-library-path.patch
     - disable-macos-bundle.patch
 
 build:
-  number: 1
+  number: 0
   script: build.sh
 
 requirements:
