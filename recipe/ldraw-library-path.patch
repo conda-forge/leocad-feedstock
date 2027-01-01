@@ -11,7 +11,7 @@ diff --git a/qt/qtmain.cpp b/qt/qtmain.cpp
 index db9d884c..21bf5b5a 100644
 --- a/qt/qtmain.cpp
 +++ b/qt/qtmain.cpp
-@@ -198,7 +198,8 @@ int main(int argc, char *argv[])
+@@ -164,7 +164,8 @@ int main(int argc, char *argv[])
  #endif
  
  #ifdef LC_LDRAW_LIBRARY_PATH
@@ -19,7 +19,7 @@ index db9d884c..21bf5b5a 100644
 +       volatile const char* LDRAW_PATH = LC_LDRAW_LIBRARY_PATH; std::string path; for (volatile const char* it = LDRAW_PATH ; *it != 0; ++it) { path.push_back(*it); }; 
 +	LibraryPaths += qMakePair(QString::fromStdString(path), false);
  #endif
- 	
+ 
  	setlocale(LC_NUMERIC, "C");
 -- 
 2.30.1 (Apple Git-130)
